@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Ahad Iqbal — Front-End Developer</title>
+  <meta name="description" content="Ahad Iqbal — Front-End Developer from Pakistan. I build clean, fast, responsive websites with HTML, CSS and JavaScript. Currently building NextStop.">
+  <link rel="canonical" href="https://ahadiqbal213.github.io/">
+  <meta name="theme-color" content="#03050c">
+  <meta name="author" content="Ahad Iqbal">
+
+  <!-- Open Graph / LinkedIn / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ahad Iqbal">
+  <meta property="og:url" content="https://ahadiqbal213.github.io/">
+  <meta property="og:title" content="Ahad Iqbal — Front-End Developer">
+  <meta property="og:description" content="I build clean, fast, responsive websites with HTML, CSS and JavaScript. Currently building NextStop.">
+  <meta property="og:image" content="https://ahadiqbal213.github.io/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ahad Iqbal — Front-End Developer">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ahad Iqbal — Front-End Developer">
+  <meta name="twitter:description" content="I build clean, fast, responsive websites with HTML, CSS and JavaScript.">
+  <meta name="twitter:image" content="https://ahadiqbal213.github.io/og-image.png">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2303050c'/%3E%3Ctext x='32' y='43' font-family='Arial, sans-serif' font-size='26' font-weight='bold' fill='%234d7cff' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- loading screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-name">AHAD</span>
+      <span class="loader-pct"><span id="loaderPct">0</span>%</span>
+    </div>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a class="nav-brand" href="#top"><span class="brand-dot" aria-hidden="true"></span> Ahad Iqbal</a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a class="nav-cta" href="mailto:ahad.iqbal213@gmail.com">Say hi <span aria-hidden="true">↗</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 01 — HERO -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="section-tag reveal"><span>01 — HERO</span><span class="tag-line"></span></div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal"><span class="dot-live" aria-hidden="true"></span> Pakistan — Available for work</p>
+            <h1 class="reveal">Front-End<br><span class="grad">Developer.</span></h1>
+            <p class="hero-sub reveal">I build clean, fast, responsive websites with HTML, CSS and JavaScript — turning ideas into interfaces that feel effortless.</p>
+
+            <div class="hero-actions reveal">
+              <a class="btn btn-primary" href="#projects">View my work <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="mailto:ahad.iqbal213@gmail.com">Get in touch</a>
+            </div>
+
+            <ul class="hero-stats reveal">
+              <li><strong>1</strong><span>Featured project</span></li>
+              <li><strong>17</strong><span>Stations shipped</span></li>
+              <li><strong>100%</strong><span>Responsive</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-card reveal" aria-hidden="true">
+            <div class="avatar">
+              <div class="avatar-ring"></div>
+              <div class="avatar-core">AI</div>
+            </div>
+            <div class="hero-card-meta">
+              <span class="hc-name">Ahad Iqbal</span>
+              <span class="hc-role">Front-End Developer</span>
+            </div>
+            <div class="hero-card-lines"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — ABOUT -->
+    <section class="about" id="about">
+      <div class="wrap">
+        <div class="section-tag reveal"><span>02 — ABOUT</span><span class="tag-line"></span></div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <h2>I care about the details <span class="grad">users feel.</span></h2>
+            <p>I'm Ahad, a front-end developer based in Pakistan. I enjoy taking a rough idea and turning it into a polished, usable interface — clean layouts, sensible structure, and interactions that don't get in the way.</p>
+            <p>My focus is the fundamentals done well: semantic HTML, modern CSS and vanilla JavaScript. Right now I'm building <strong>NextStop</strong>, a complete metro ticketing experience, and growing my portfolio one project at a time.</p>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="row"><span>Based in</span><strong>Pakistan</strong></div>
+            <div class="row"><span>Focus</span><strong>Front-End Development</strong></div>
+            <div class="row"><span>Tools</span><strong>HTML · CSS · JavaScript</strong></div>
+            <div class="row"><span>Currently</span><strong>Building NextStop</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — SKILLS -->
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <div class="section-tag reveal"><span>03 — SKILLS</span><span class="tag-line"></span></div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>HTML5</span><i>·</i><span>CSS3</span><i>·</i><span>JavaScript</span><i>·</i><span>Responsive Design</span><i>·</i><span>Flexbox</span><i>·</i><span>CSS Grid</span><i>·</i><span>Git &amp; GitHub</span><i>·</i><span>UI / UX</span><i>·</i><span>Accessibility</span><i>·</i>
+          <span>HTML5</span><i>·</i><span>CSS3</span><i>·</i><span>JavaScript</span><i>·</i><span>Responsive Design</span><i>·</i><span>Flexbox</span><i>·</i><span>CSS Grid</span><i>·</i><span>Git &amp; GitHub</span><i>·</i><span>UI / UX</span><i>·</i><span>Accessibility</span><i>·</i>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="skill-cards">
+          <article class="skill-card reveal">
+            <span class="skill-num">01</span>
+            <h3>Structure</h3>
+            <p>Semantic HTML that's clear, accessible and easy to maintain — the solid base every good page needs.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-num">02</span>
+            <h3>Style</h3>
+            <p>Modern CSS: custom properties, flexbox, grid and fluid layouts that look right on any screen.</p>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-num">03</span>
+            <h3>Behaviour</h3>
+            <p>Vanilla JavaScript for interactions, form handling and the small bits of logic that bring a page to life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — PROJECTS -->
+    <section class="projects" id="projects">
+      <div class="wrap">
+        <div class="section-tag reveal"><span>04 — PROJECTS</span><span class="tag-line"></span></div>
+
+        <article class="project-card reveal">
+          <div class="project-media">
+            <img src="nextstop.png" alt="NextStop metro booking web app preview" loading="lazy" width="1200" height="630">
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3>NextStop</h3>
+              <span class="badge">Featured</span>
+            </div>
+            <p>A metro ticketing web app with ticket booking, a 17-station terminal finder, lost &amp; found and complaints — built as a fast static site with one shared stylesheet and script.</p>
+            <ul class="chips">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://ahadiqbal213.github.io/nextstop/" target="_blank" rel="noopener">Live site <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/ahadiqbal213/nextstop" target="_blank" rel="noopener">View code</a>
+            </div>
+          </div>
+        </article>
+
+        <p class="more-note reveal">More projects on the way — <a href="https://github.com/ahadiqbal213" target="_blank" rel="noopener">see my GitHub ↗</a></p>
+      </div>
+    </section>
+
+    <!-- 05 — CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-tag reveal"><span>05 — CONTACT</span><span class="tag-line"></span></div>
+
+        <div class="contact-card reveal">
+          <p class="eyebrow">Let's build something</p>
+          <h2>Have a project in mind? <span class="grad">Let's talk.</span></h2>
+          <p>Whether it's a landing page, a portfolio, or a small web app — I'd be glad to hear about it. The fastest way to reach me is email.</p>
+          <a class="btn btn-primary btn-lg" href="mailto:ahad.iqbal213@gmail.com">ahad.iqbal213@gmail.com <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Ahad Iqbal</span>
+      <div class="footer-links">
+        <a href="mailto:ahad.iqbal213@gmail.com">Email</a>
+        <a href="https://github.com/ahadiqbal213" target="_blank" rel="noopener">GitHub</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
