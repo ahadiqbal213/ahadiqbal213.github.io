@@ -33,7 +33,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/style.css">
   <script src="/script.js" defer></script>
@@ -59,8 +59,9 @@
   <!-- loading screen -->
   <div class="loader" id="loader" aria-hidden="true">
     <div class="loader-inner">
-      <span class="loader-name">AHAD</span>
-      <span class="loader-pct"><span id="loaderPct">0</span>%</span>
+      <div class="loader-icon">AI</div>
+      <span class="loader-name">Ahad Iqbal</span>
+      <span class="loader-track"><span class="loader-fill" id="loaderFill"></span></span>
     </div>
   </div>
 
@@ -119,6 +120,38 @@
             </div>
             <div class="hero-card-lines"><span></span><span></span><span></span></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- quick links -->
+    <section class="app-dock" aria-label="Quick links">
+      <div class="wrap">
+        <div class="app-grid reveal">
+          <a class="app-tile" href="/about/">
+            <span class="app-icon app-icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c0-3.3 3.1-5.4 7-5.4s7 2.1 7 5.4"/></svg>
+            </span>
+            <span class="app-label">About</span>
+          </a>
+          <a class="app-tile" href="/services/">
+            <span class="app-icon app-icon-indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"/><path d="M18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>
+            </span>
+            <span class="app-label">Services</span>
+          </a>
+          <a class="app-tile" href="/projects/">
+            <span class="app-icon app-icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+            </span>
+            <span class="app-label">Projects</span>
+          </a>
+          <a class="app-tile" href="/contact/">
+            <span class="app-icon app-icon-slate" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="3"/><path d="M4.5 8l7.5 5 7.5-5"/></svg>
+            </span>
+            <span class="app-label">Contact</span>
+          </a>
         </div>
       </div>
     </section>

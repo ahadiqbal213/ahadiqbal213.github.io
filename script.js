@@ -3,7 +3,7 @@
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const loader = document.getElementById("loader");
-  const pct = document.getElementById("loaderPct");
+  const loaderFill = document.getElementById("loaderFill");
 
   /* ---------- page transition overlay ---------- */
   const pageFade = document.createElement("div");
@@ -148,7 +148,7 @@
       if (start === null) start = ts;
       const progressValue = Math.min(1, (ts - start) / duration);
       const eased = 1 - Math.pow(1 - progressValue, 3);
-      if (pct) pct.textContent = String(Math.round(eased * 100));
+      if (loaderFill) loaderFill.style.width = (eased * 100).toFixed(1) + "%";
       if (progressValue < 1) {
         requestAnimationFrame(tick);
       } else {
