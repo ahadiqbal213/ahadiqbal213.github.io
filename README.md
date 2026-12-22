@@ -1,6 +1,6 @@
 # Ahad Iqbal — Portfolio
 
-Personal portfolio of **Ahad Iqbal**, a front-end developer based in Islamabad, Pakistan.
+Personal portfolio of **Ahad Iqbal**, a full-stack developer based in Islamabad, Pakistan.
 A multi-page static site built with semantic HTML, modern CSS and vanilla JavaScript — no frameworks, no build step.
 
 **Live:** https://ahadiqbal213.github.io/
@@ -16,6 +16,10 @@ A multi-page static site built with semantic HTML, modern CSS and vanilla JavaSc
 | Contact | `/contact/` |
 
 NextStop lives in its own repo: https://github.com/ahadiqbal213/nextstop
+
+Metro Bus Reservation System lives in its own repo: https://github.com/ahadiqbal213/MetroBusReservation
+
+Its annotated screenshots are in `metro/` (01 — 11, in app-flow order).
 
 ## Animation
 
@@ -49,6 +53,7 @@ style.css           theme, layout, animations
 script.js           loader, reveals, transitions, nav
 og-image.png        1200×630 social preview
 nextstop.png        NextStop project preview
+metro/              Metro Bus Reservation System screenshots (01 — 11)
 robots.txt
 sitemap.xml
 ```
